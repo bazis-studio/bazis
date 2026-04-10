@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAZIS | Официальный портал</title>
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --card-bg: #161616;
+            --accent-color: #cc0000; /* Цвет рок-н-ролла и драйва */
+            --text-main: #e0e0e0;
+            --text-dim: #888;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            border-bottom: 3px solid var(--accent-color);
+        }
+
+        header h1 {
+            font-size: 4rem;
+            margin: 0;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: rgba(20, 20, 20, 0.95);
+            position: sticky;
+            top: 0;
+            padding: 15px;
+            z-index: 1000;
+            border-bottom: 1px solid #333;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--text-dim);
+            text-decoration: none;
+            margin: 5px 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: #fff; }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 20px; }
+        
+        section { margin-bottom: 80px; }
+        h2 { font-size: 2rem; border-bottom: 1px solid var(--accent-color); display: inline-block; margin-bottom: 30px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .card:hover { border-color: var(--accent-color); transform: translateY(-5px); }
+
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-top: 10px;
+        }
+
+        .support-box {
+            background: #1a1a1a;
+            border-left: 5px solid var(--accent-color);
+            padding: 20px;
+        }
+
+        footer { text-align: center; padding: 60px; color: var(--text-dim); border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BAZIS</h1>
+    <p style="letter-spacing: 3px;">MUSIC • TECH • FAMILY</p>
+</header>
+
+<nav>
+    <a href="#about">О нас</a>
+    <a href="#media">Медиа</a>
+    <a href="#news">Новости</a>
+    <a href="#projects">Проекты</a>
+    <a href="#support">Поддержка</a>
+</nav>
+
+<div class="container">
+    
+    <section id="about">
+        <h2>О Bazis</h2>
+        <p>Bazis — это независимое музыкальное объединение и творческий лейбл. Мы верим, что музыка — это фундамент, на котором строится личность. Наша цель: создавать честный звук и объединять людей, которым не всё равно.</p>
+        <p>Здесь мы делимся своими альбомами, техническими наработками и планами на будущее.</p>
+    </section>
+
+    <section id="media">
+        <h2>Медиа</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Аудиозаписи</h3>
+                <p>Треки из грядущего альбома «Фундамент» и акустические каверы.</p>
+                <span style="color: var(--text-dim);">Плеер в разработке...</span>
+            </div>
+            <div class="card">
+                <h3>Видео</h3>
+                <p>Записи репетиций, живые выступления и творческие отчеты.</p>
+                <span style="color: var(--text-dim);">Раздел наполняется...</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="news">
+        <h2>Новости</h2>
+        <div class="card">
+            <strong>Апрель 2026</strong>
+            <p>Запущен официальный сайт Bazis. Начинаем перенос материалов объединения в сеть.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Будущее</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Bazis Wiki</h3>
+                <p>База знаний по музыке, настройке гитар и сборке серверов на Xeon.</p>
+            </div>
+            <div class="card">
+                <h3>Форум</h3>
+                <p>Место для общения нашего комьюнити.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="support">
+        <h2>Поддержка</h2>
+        <div class="support-box">
+            <p>Если вам близко то, что мы делаем, вы можете поддержать Bazis Records:</p>
+            <ul>
+                <li><strong>Донаты:</strong> [Тут впиши номер карты или ссылку]</li>
+                <li><strong>Связь:</strong> [Тут впиши свою почту]</li>
+            </ul>
+            <p>Любая поддержка помогает нам покупать новые струны, улучшать оборудование и развивать серверы.</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 BAZIS Records • Создано в Ишиме</p>
+</footer>
+
+</body>
+</html>
